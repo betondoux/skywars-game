@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SKY WARS</string>
+    <string name="title_activity_main">SKY WARS</string>
+    <string name="package_name">com.skywars.game</string>
+    <string name="custom_url_scheme">com.skywars.game</string>
+</resources>
